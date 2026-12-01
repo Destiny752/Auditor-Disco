@@ -1,0 +1,14 @@
+# Reportes y logs locales generados por la herramienta
+Reportes/
+
+# Binarios y paquetes compilados (se generan con Compilar-Exe.ps1 o GitHub Releases)
+*.exe
+*.rar
+*.zip
+
+# Archivos del sistema y editores
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+*.log
