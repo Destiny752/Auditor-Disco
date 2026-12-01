@@ -1,8 +1,7 @@
 # Reportes y logs locales generados por la herramienta
 Reportes/
 
-# Binarios y paquetes compilados (se generan con Compilar-Exe.ps1 o GitHub Releases)
-*.exe
+# Paquetes comprimidos (el .exe compilado sí se incluye en el repositorio)
 *.rar
 *.zip
 
